@@ -29,5 +29,12 @@ Check:
 
 # Software Checks
 
-1. Does the hotspot connection `udoo-bolt` appear on your computer//android device and can you connect to it?
-2. 
+1. Does the hotspot connection `bolt` appear on your computer/android device and can you connect to it? If you have problems, please see the Troubleshooting section of the `Networking` page.
+2. Can you SSH into the udoo-bolt computer? (`ssh bolt@10.42.0.1`)
+3. In the docker-compose.yml file, does the `record` service align with your objectives (size of the bag, name and maximum bags to keep)?
+4. Does the `.env` file have every topic you desire to record?
+5. Can you run the `docker-compose up` command?
+    1. Can you connect the android device to the running docker-bridge?
+    2. Is the debug node working? (If the debug node isn't working, at least 1 topic was not advertised)
+    3. Does every topic to be recorded appear on the debug at the desired frequency?
+6. After stoping the docker-compose, did the rosbag closed properly and are the desired topics in there?
