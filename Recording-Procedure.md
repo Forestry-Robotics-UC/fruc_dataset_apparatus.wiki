@@ -8,5 +8,5 @@ Please ensure that the **[Pre-recording checklist](https://github.com/Forestry-R
     3. SSH into the uddo bolt: `ssh bolt@10.42.0.1`
 4. Connect your Android device network to the hotspot;
 5. Run `docker-compose up`. You can open multiple SSH connections and run the `lazydocker` and `btop` command to see extra debugging;
-6. Connect your Start a new run from your android device;
+6. Start a new run from your android device;
 7. Start walking.
