@@ -1,7 +1,0 @@
-# Udoo Bolt
-
-
-
-
-# Steam Deck
-
