@@ -49,8 +49,6 @@ To begin recording data on any Linux-based computer, follow the steps below:
 
    The recording system is now up and running, capturing data from the selected topics and storing it in a rosbag file under `fruc_dataset_apparatus/docker`. You can customize the behavior and settings of the recording system by modifying the `docker-compose.yml` file or other relevant configuration files within the repository.
 
-Note: Make sure to regularly check for updates or changes to the documentation, repository, or container configurations to stay up to date with the latest improvements and modifications.
-
 
 # Component List
 
