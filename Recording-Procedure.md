@@ -10,29 +10,3 @@ Please ensure that the **[Pre-recording checklist](https://github.com/Forestry-R
 5. Run `docker-compose up`. You can open multiple SSH connections and run the `lazydocker` and `btop` command to see extra debugging;
 6. Connect your Start a new run from your android device;
 7. Start walking.
-
-
-
-# On-Field Troubleshooting
-
-
-
-### SSH connection not establish
-First check if you are connected to the hotspot created by the udoo bolt:
-
-`nmcli con show`
-
-If the bolt connection is not in green try to connect:
-`nmcli con up bolt`
-
-If you are connected and still can't SSH try to ping the connection:
-
-`ping 10.42.0.1`
-
-If you **can ping**, you probably lack the permissions or have a typo in your command.
-
-If you **can't ping** check your ip:
-
-`ip a`
-
-Try again to ping replacing the last digit of your ip with a 1 (by default the ip of the bolt ends with a 1) and try to ping again and then SSH.
