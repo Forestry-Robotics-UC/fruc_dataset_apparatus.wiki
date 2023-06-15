@@ -50,6 +50,24 @@ To begin recording data on any Linux-based computer, follow the steps below:
    The recording system is now up and running, capturing data from the selected topics and storing it in a rosbag file under `fruc_dataset_apparatus/docker`. You can customize the behavior and settings of the recording system by modifying the `docker-compose.yml` file or other relevant configuration files within the repository.
 
 
+# Basic Customization
+
+To start using the recording system, simply run the command `docker compose up`. This command will launch the system with default settings and configurations. However, you may want to customize certain parameters based on your specific requirements. This section will guide you on how to customize various aspects of the system.
+
+## Sensor Parameters
+
+To customize the parameters of the sensors used in the system, such as frequency, topic names, topic availability, compression rates, and more, you need to edit the corresponding launch files located in the `fruc_dataset_apparatus/catkin_ws/src/sensor_tools/launch/` directory. Each sensor has its own launch file that contains the specific parameters for that sensor.
+
+You can modify these launch files using a text editor to adjust the desired parameters. Make sure to save the changes after editing. However, please note that **Xsens parameters have a separate configuration that can be modified in the `docker-compose.yml` file**. For more detailed information on customizing Xsens parameters, refer to the [in-depth overview of the melodic docker image](https://github.com/Forestry-Robotics-UC/fruc_dataset_apparatus/wiki/Docker-Images#ros-melodic).
+
+## Rosbag Recording
+
+The recording service in the system allows you to capture data into rosbag files. You can customize various configurations related to rosbag recording by editing the `docker-compose.yml` file.
+
+For example, you can modify parameters such as the name of the rosbag file, the maximum size of the bag file, the maximum number of bags to keep, and more. Locate the recording service section in the `docker-compose.yml` file and adjust the parameters according to your preferences. Save the changes after modifying the file.
+
+
+
 # Component List
 
 ## Electrical components
