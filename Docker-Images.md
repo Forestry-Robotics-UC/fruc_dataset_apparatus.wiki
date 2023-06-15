@@ -80,7 +80,7 @@ A base noetic image with the software necessary to use the Livox LiDAR and the I
 - [librealsense2](https://github.com/IntelRealSense/librealsense/releases/tag/v2.50.0)
 - catkin_tools
 
-## Environment Variables
+### Environment Variables
 
 - **SETUP**: The path for the setup.bash file used in the source. default: "opt/ros/$ROS_DISTRO/devel/setup.bash"
 - **BUILDLIST**: Packages to be compiled by catkin_tools
