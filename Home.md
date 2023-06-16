@@ -70,8 +70,6 @@ For example, you can modify parameters such as the name of the rosbag file, the 
 
 # Component List
 
-## Electrical components
-
 ## Sensors
 
 The recording system incorporates various sensors to capture data from the environment. These sensors enable perception, localization, and environmental awareness within the ROS ecosystem. The following sensors are utilized in the system:
