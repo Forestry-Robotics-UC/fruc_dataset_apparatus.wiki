@@ -22,7 +22,7 @@ Check:
 ## Power Checks
 
 - [ ] Is the battery charged?
-- [ ] Is the buzzer connected to the battery with the alarm ringing at 3V? **IMPORTANT, DON'T SKIP**
+- [ ] Is the buzzer connected to the battery with the alarm ringing at 3.4V? **IMPORTANT, DON'T SKIP**
 - [ ] Connect the battery to the Udoo bolt and check if the fans are spinning and the Livox LiDAR is making noise (if not it something is not connected).
 - [ ] Is the Udoo powered-on?
 - [ ] Is the android device charged?
