@@ -1,4 +1,4 @@
-# How to setup Steam Deck for the FRUC apparatus
+# How to setup Steam Deck
 
 The Steam Deck is a powerful handheld gaming device developed by Valve Corporation. In FRUC, we are leveraging this device to replace our previous mainboard, to provide better performance and easier usage with a handheld interface to interact and monitor the different components. To set up the Steam Deck, users must follow a series of initialization and installation steps. 
 
