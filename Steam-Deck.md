@@ -43,39 +43,19 @@ git submodule init
 git submodule update
 ```
 
-Create a `.env` file in the `docker/` directory of the repository. This file will specify the topic names you want to record. Open the `.env` file in a text editor and define the topics using the following format:
-   ```bash
-   USER=username
 
-   TOPICS="
-       /imu/data
-       /imu/mag
-       /imu/temperature
-       /livox/lidar
-       /mynteye/left_rect/image_rect/compressed
-       /mynteye/left_rect/camera_info
-       /mynteye/right_rect/image_rect/compressed
-       /mynteye/right_rect/camera_info
-       /mynteye/depth/image_raw
-       /realsense/color/image_raw/compressed
-       /realsense/color/camera_info
-       /realsense/aligned_depth_to_color/image_raw/compressedDepth
-       /realsense/aligned_depth_to_color/camera_info
-       /realsense/accel/sample
-       /realsense/gyro/sample
-       /mimix3/gps/assisted
-   "
-   ```
+# How to Record with Steam Deck
 
-In the above example, we have provided a list of example topics that you may want to record. You can customize this list based on your specific requirements.
+1. Power-on the Steam Deck
+2. Click on the "STEAM" Physical button (in-front bottom left);
+3. Click on "Power" and then "Switch to Desktop";
 
-Connect the required sensors to your computer, making sure they are properly powered. This may involve connecting devices such as the Mynt Eye s1030 camera, Xsens IMU, Intel Realsense D435i camera, Livox LiDAR, and any other sensors you wish to use.
+<img width="451" height="514" alt="steam_boot" src="https://github.com/user-attachments/assets/b18542b7-f332-47c1-a9a0-fc1b31b275cf" />
 
-Open a terminal or command prompt and navigate to the `fruc_dataset_apparatus/docker` directory within the downloaded repository. Run the following command to start the recording system using Podman Compose:
-```bash
-BUILDAH_FORMAT=docker podman-compose up
-```
+4. To **start** a Recording session click simultaneously on the in-back bottom left button with a long press (red circle with a 1) and in-back bottom right with a single click (green circle with a 2);
+5. Follow the prompted texts;
+6. To **stop** recording click simultaneously on the in-back bottom left button with a long press (red circle with a 1) and in-back top left with a single click (blue circle with a 3);
 
-Podman Compose will read the configuration from the `docker-compose.yml` file and launch the required containers with the specified settings. You will see the output and logs from each container in the terminal window.
+<img width="592" height="239" alt="steam_deck" src="https://github.com/user-attachments/assets/0ce90f07-6e70-433b-a408-51156d218d85" />
 
-The recording system is now up and running, capturing data from the selected topics and storing it in a rosbag file under `fruc_dataset_apparatus/docker`. You can customize the behavior and settings of the recording system by modifying the `docker-compose.yml` file or other relevant configuration files within the repository.
+7. The ros2 bags will be under `~/fruc/fruc_dataset_apparatus/recordings/`
