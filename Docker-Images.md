@@ -6,13 +6,15 @@ The FRUC Dataset Apparatus uses containerized ROS2 (Jazzy) services for modular 
 
 The `docker-compose.yml` file orchestrates multiple ROS2 containers that communicate over a shared network:
 
-- **realsense**: Intel Realsense D435i depth camera driver
-- **xsens**: Xsens IMU sensor driver
-- **ouster**: Ouster LiDAR driver
+- **realsense**: Intel Realsense D435i depth camera driver (hardware time-synced via RPi Pico)
+- **xsens**: Xsens IMU sensor driver (hardware time-synced via RPi Pico)
+- **ouster**: Ouster LiDAR driver (hardware time-synced via RPi Pico)
 - **emlid**: Emlid GNSS receiver driver
 - **recording**: Records selected ROS2 topics to rosbag files
 - **publisher**: Publishes robot descriptions and static transforms
 - **foxglove-bridge**: Visualization server for real-time data monitoring
+
+The Raspberry Pi Pico time synchronization board ensures synchronized timestamps across the Xsens, Realsense, and Ouster sensors by providing a common reference clock signal to each device.
 
 All containers use the **ros:jazzy-ros-base** image as their foundation and build upon it with sensor-specific dependencies.
 
@@ -37,6 +39,8 @@ Common dependencies include:
 
 **Purpose**: Intel Realsense D435i depth camera integration
 
+**Hardware Time Synchronization**: Connected to RPi Pico time sync board via GPIO/UART for synchronized timestamps
+
 **Key Dependencies**:
 - `librealsense2` (Intel RealSense SDK)
 - `ros-jazzy-cv-bridge`
@@ -45,9 +49,9 @@ Common dependencies include:
 - `ros-jazzy-sensor-msgs`
 
 **Published Topics**:
-- `/camera/color/image_raw` - RGB color stream
+- `/camera/color/image_raw` - RGB color stream (hardware time-synced)
 - `/camera/color/camera_info` - Color camera calibration
-- `/camera/aligned_depth_to_color/image_raw` - Aligned depth data
+- `/camera/aligned_depth_to_color/image_raw` - Aligned depth data (hardware time-synced)
 - `/camera/aligned_depth_to_color/camera_info` - Depth camera calibration
 - `/camera/color/metadata` - Frame metadata
 
@@ -55,13 +59,15 @@ Common dependencies include:
 
 **Purpose**: Xsens MTi IMU sensor integration
 
+**Hardware Time Synchronization**: Connected to RPi Pico time sync board via GPIO/UART for synchronized timestamps
+
 **Key Dependencies**:
 - Xsens ROS2 driver packages
 - Serial communication libraries
 
 **Published Topics**:
-- `/imu/data` - IMU accelerometer and gyroscope data
-- `/imu/mag` - Magnetometer data
+- `/imu/data` - IMU accelerometer and gyroscope data (hardware time-synced)
+- `/imu/mag` - Magnetometer data (hardware time-synced)
 - `/heading` - Computed heading angles
 
 **Device Access**: Requires `/dev/ttyUSB0` for serial communication
@@ -70,13 +76,15 @@ Common dependencies include:
 
 **Purpose**: Ouster LiDAR sensor integration
 
+**Hardware Time Synchronization**: Connected to RPi Pico time sync board via GPIO/UART for synchronized timestamps
+
 **Key Dependencies**:
 - Ouster ROS2 driver
 - Point cloud processing libraries
 
 **Published Topics**:
-- `/ouster/lidar_packets` - Raw LiDAR packets
-- `/ouster/imu_packets` - LiDAR internal IMU packets
+- `/ouster/lidar_packets` - Raw LiDAR packets (hardware time-synced)
+- `/ouster/imu_packets` - LiDAR internal IMU packets (hardware time-synced)
 - `/ouster/metadata` - LiDAR configuration and metadata
 - `/ouster/points` - Processed point cloud (if enabled)
 

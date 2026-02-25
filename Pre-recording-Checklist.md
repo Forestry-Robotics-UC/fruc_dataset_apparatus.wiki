@@ -15,28 +15,37 @@ Verify all mechanical connections:
 1. **Xsens IMU**: 
    - Device is properly mounted
    - USB connection to hub is secure
+   - **Time sync connection to RPi Pico is secure** (GPIO/UART)
    
 2. **Intel Realsense D435i**:
    - Mounted securely in position
    - USB-C connection is secure
    - Lens is clean and unobstructed
+   - **Time sync connection to RPi Pico is secure** (GPIO/UART)
    
 3. **Ouster LiDAR**:
    - Mounted in correct orientation
    - Ethernet cable properly connected
    - Power connection verified (should make audible sound when powered)
    - Lens is clean
+   - **Time sync connection to RPi Pico is secure** (GPIO/UART)
 
 4. **Emlid GNSS Receiver**:
    - Antenna positioned for sky visibility
    - Serial connection secure
    - Device properly mounted
 
+5. **Raspberry Pi Pico Time Sync Board**:
+   - All sensor connections (Xsens, Realsense, Ouster) are secure
+   - Board is properly powered
+   - Board is stable and mounted securely
+
 ### Backpack/Computer System
 1. Check all USB hub connections
 2. Verify Ethernet connections to LiDAR
-3. Ensure main compute system (Steam Deck) is mounted securely
-4. Check battery connections and charge level
+3. Verify RPi Pico time sync board connections (to Xsens, Realsense, and Ouster)
+4. Ensure main compute system (Steam Deck) is mounted securely
+5. Check battery connections and charge level
 
 ## Power Checks
 
