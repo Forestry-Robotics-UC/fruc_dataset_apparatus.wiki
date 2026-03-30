@@ -1,27 +1,3 @@
-```markdown
-## Network Connectivity Issues
-
-### Can't establish SSH connection to compute system
-
-First check if you are connected to the hotspot:
-
-`nmcli con show`
-
-If the bolt connection is not shown in green, try to connect:
-`nmcli con up bolt`
-
-If you are connected and still can't SSH, try to ping the connection:
-
-`ping 10.42.0.1`
-
-If you **can ping**, you probably lack the permissions or have a typo in your command.
-
-If you **can't ping**, check your IP:
-
-`ip a`
-
-Try again to ping, replacing the last digit of your IP with a 1 (by default the bolt ends with .1) and attempt SSH again.
-
 ## Recording and Sensor Issues
 
 ### No topics appearing when launching system
@@ -86,4 +62,3 @@ ros2 node list
 **ROS2 domain ID mismatch**: Ensure all containers and client machines use the same `ROS_DOMAIN_ID` (default is 0)
 
 **Network connectivity**: ROS2 requires UDP multicast on the local network. Some firewalls may block this.
-```

@@ -53,13 +53,14 @@ The Steam Deck can be used as the main recording and control platform for the FR
 
 The Steam Deck supports physical button shortcuts for recording control:
 
+<img width="592" height="239" alt="steam_deck_buttons" src="https://github.com/user-attachments/assets/0ce90f07-6e70-433b-a408-51156d218d85" />
+
 1. **Start Recording**:
    - Hold the back-left button (button with red circle marked "1")
    - Press the back-right button (button with green circle marked "2")
    - A dialog will appear prompting you to enter a recording name
    - Select which topics to record
 
-<img width="592" height="239" alt="steam_deck_buttons" src="https://github.com/user-attachments/assets/0ce90f07-6e70-433b-a408-51156d218d85" />
 
 2. **Monitor Recording**: The console output will show:
    - Topic subscription status

@@ -1,10 +1,26 @@
 # Getting Started
 
-The FRUC Dataset Apparatus is a ROS2-based multi-sensor recording system designed to capture synchronized data from various sensors for robotics research. This system uses Docker containers to manage different sensor drivers and recording pipelines.
+The **FRUC Dataset Apparatus** is a ROS2-based multi-sensor recording system designed to capture synchronized data from various sensors for robotics research. This system uses containerized deployments to manage different sensor drivers and recording pipelines.
+
+> **Container Runtime:** The system uses **Docker** on desktop/workstation systems and **Podman** on SteamDeck. Both are fully compatible and interchangeable for this system.
+
+## Quick Navigation
+
+**New to the system?** Start here:
+- **[User Manual](User-Manual.md)** - Complete guide for recording data (recommended for first-time users)
+- **[Installation & Setup](Installation-Setup.md)** - Step-by-step installation instructions
+- **[Technical Architecture](Technical-Architecture.md)** - System design and components overview
+- **[Scripts Reference](Scripts-Reference.md)** - Detailed documentation of all scripts
+- **[Tools & Dependencies](Tools-Libraries-Dependencies.md)** - Libraries, frameworks, and technical stack
+- **[Developer Guide](Developer-Guide.md)** - For modifying and extending the system
+
+---
 
 ## Prerequisites
 
-1. **Install Docker and Docker Compose**: Download from the official website [here](https://www.docker.com/) and follow the installation instructions specific to your operating system.
+1. **Install Container Runtime**:
+   - **Desktop/Workstation**: Install [Docker and Docker Compose](https://www.docker.com/)
+   - **SteamDeck**: Podman comes pre-installed; use `podman` and `podman-compose` commands (see [Steam Deck](Steam-Deck.md) guide)
 
 2. **Clone the Repository**: Download the repository containing the necessary files for recording:
    ```bash
@@ -32,11 +48,11 @@ The recording system is built on ROS2 (Jazzy distribution) and uses containerize
 
 ## Launching the System
 
-### Using Interactive GUI (Recommended if working with the SteamDeck)
+### Using Interactive GUI (Recommended for Desktop/SteamDeck)
 
 From the repository root, run:
 ```bash
-./launch-system.sh
+./launch-system.sh  # Works on both Docker (desktop) and Podman (SteamDeck)
 ```
 
 This will:
@@ -108,10 +124,32 @@ Or if you're using GNOME desktop:
 
 Rosbag files will be saved to the `rosbags/` directory in the repository root.
 
+---
 
+## Documentation Map
 
+### For Users
+- **[User Manual](User-Manual.md)** - How to record data, configure sensors, and process recordings
+- **[Installation & Setup](Installation-Setup.md)** - System requirements and installation procedures
+- **[Troubleshooting](Troubleshoot.md)** - Common issues and solutions
 
-# Component List
+### For Developers
+- **[Developer Guide](Developer-Guide.md)** - Adding sensors, modifying containers, extending functionality
+- **[Technical Architecture](Technical-Architecture.md)** - System design, data flow, and component details
+- **[Scripts Reference](Scripts-Reference.md)** - Detailed documentation of all bash and Python scripts
+- **[Tools & Dependencies](Tools-Libraries-Dependencies.md)** - Complete list of libraries and frameworks
+
+### System Setup Guides
+- **[Docker Images](Docker-Images.md)** - Container architecture and building
+- **[Networking](Networking.md)** - Network configuration for multi-sensor systems
+- **[Pre-recording Checklist](Pre-recording-Checklist.md)** - Verification steps before recording
+- **[Post-Recording Procedure](Post-Recording-Procedure.md)** - Data processing after recording
+- **[Recording Procedure](Recording-Procedure.md)** - Step-by-step recording workflow
+- **[Steam Deck](Steam-Deck.md)** - Deployment on SteamDeck
+
+---
+
+## System Architecture Summary
 
 ## Sensors
 
@@ -130,6 +168,54 @@ These sensors are integrated as separate ROS2 node containers that publish data 
 ## Time Synchronization
 
 A Raspberry Pi Pico acts as a time synchronization hub for the Xsens IMU, Intel Realsense camera, and Ouster LiDAR. This ensures that data from these three sensors shares a common, synchronized time reference, which is critical for accurate sensor fusion and data analysis. The RPi Pico communicates timing information to each sensor via dedicated connections.
+
+---
+
+## Key Features
+
+**Multi-Sensor Integration** - Support for IMU, LiDAR, depth camera, and GNSS  
+**Hardware Time Synchronization** - RPi Pico-based sync across sensors  
+**Flexible Recording Configuration** - Select topics, set split size/duration, choose compression  
+**Docker-Based Architecture** - Modular, reproducible container setup  
+**ROS2 Jazzy** - Latest LTS distribution with modern ROS2 features  
+**Interactive GUI** - Easy-to-use kdialog and zenity interfaces  
+**Comprehensive Rosbag Output** - With metadata and info files  
+**extensible Design** - Add new sensors with Dockerfile modifications  
+
+---
+
+## System Requirements
+
+- **OS**: Ubuntu 22.04 LTS or later
+- **CPU**: Quad-core minimum (8-core recommended)
+- **RAM**: 8 GB minimum (16 GB recommended)
+- **Storage**: 500 GB+ fast SSD
+- **Network**: Gigabit Ethernet for Ouster link-local
+
+For detailed requirements, see [Installation & Setup](Installation-Setup.md#system-requirements)
+
+---
+
+## Quick Start
+
+1. **Install**: Follow [Installation & Setup](Installation-Setup.md)
+2. **Verify**: Run `./docker/pre_recording_test.sh`
+3. **Record**: Execute `./launch-system.sh`
+4. **Process**: See [Post-Recording Procedure](Post-Recording-Procedure.md)
+
+---
+
+## Support & Resources
+
+- Full documentation in this wiki
+- Common issues: See [Troubleshooting](Troubleshoot.md)
+- Data storage: Check [Post-Recording Procedure](Post-Recording-Procedure.md)
+- Sensor help: Review specific sensor documentation in [Technical Architecture](Technical-Architecture.md)
+
+---
+
+**Last Updated**: 2026-03-30  
+**Want to contribute?** See [Developer Guide](Developer-Guide.md)
 
 
 
