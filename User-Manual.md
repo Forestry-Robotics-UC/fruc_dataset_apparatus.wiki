@@ -768,8 +768,8 @@ Name recordings meaningfully for later identification.
 
 If you encounter issues:
 
-1. Check the [Troubleshooting Wiki Page](Troubleshoot.md)
-2. Review [Technical Architecture](Technical-Architecture.md) for system design
+1. Check the [Troubleshooting Wiki Page](Troubleshoot)
+2. Review [Technical Architecture](Technical-Architecture) for system design
 3. Check Docker container logs: `docker logs container_name`
 4. Run diagnostics: `./docker/pre_recording_test.sh`
 5. Contact the development team or check GitHub issues
@@ -777,5 +777,5 @@ If you encounter issues:
 ---
 
 **Last Updated**: 2026-03-30  
-**For technical details, see**: [Technical Architecture](Technical-Architecture.md)  
-**For advanced configuration, see**: [Developer Guide](Developer-Guide.md)
+**For technical details, see**: [Technical Architecture](Technical-Architecture)  
+**For advanced configuration, see**: [Developer Guide](Developer-Guide)

@@ -297,8 +297,8 @@ The modular container design allows:
 
 See the following documents for more information:
 
-- [Installation and Setup](Installation-Setup.md) - Installation instructions
-- [Tools and Libraries](Tools-Libraries-Dependencies.md) - Complete dependency list
-- [Developer Guide](Developer-Guide.md) - For developers modifying the system
-- [User Manual](User-Manual.md) - For end-users recording data
-- [Scripts Reference](Scripts-Reference.md) - Detailed script documentation
+- [Installation and Setup](Installation-Setup) - Installation instructions
+- [Tools and Libraries](Tools-Libraries-Dependencies) - Complete dependency list
+- [Developer Guide](Developer-Guide) - For developers modifying the system
+- [User Manual](User-Manual) - For end-users recording data
+- [Scripts Reference](Scripts-Reference) - Detailed script documentation

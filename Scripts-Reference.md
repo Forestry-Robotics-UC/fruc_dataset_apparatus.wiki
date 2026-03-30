@@ -688,9 +688,9 @@ cat recording.log
 
 ## Related Documentation
 
-- [User Manual - Getting Started](User-Manual.md)
-- [Developer Guide](Developer-Guide.md)
-- [Technical Architecture](Technical-Architecture.md)
+- [User Manual - Getting Started](User-Manual)
+- [Developer Guide](Developer-Guide)
+- [Technical Architecture](Technical-Architecture)
 
 ---
 

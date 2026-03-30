@@ -7,12 +7,12 @@
 ## **Getting Started**
 
 ### For End Users
-1. **[Home](Home.md)** Start here
+1. **[Home](Home)** Start here
    - Overview and quick navigation
    - System summary and key features
    - Prerequisites
 
-2. **[User Manual](User-Manual.md)** Core user guide
+2. **[User Manual](User-Manual)** Core user guide
    - Hardware and software requirements
    - Installation walkthrough
    - Configuration guides
@@ -20,7 +20,7 @@
    - Post-recording workflows
    - Troubleshooting for users
 
-3. **[Installation & Setup](Installation-Setup.md)** Detailed setup
+3. **[Installation & Setup](Installation-Setup)** Detailed setup
    - System preparation
    - Docker installation
    - Sensor configuration
@@ -29,17 +29,17 @@
    - Post-installation configuration
 
 ### For Your First Recording
-1. Read: [User Manual - Quick Start](User-Manual.md#recording-your-first-dataset)
-2. Setup: [Installation & Setup](Installation-Setup.md)
-3. Configure: [User Manual - Configuration](User-Manual.md#configuration)
-4. Record: [User Manual - Recording](User-Manual.md#recording-your-first-dataset)
+1. Read: [User Manual - Quick Start](User-Manual#recording-your-first-dataset)
+2. Setup: [Installation & Setup](Installation-Setup)
+3. Configure: [User Manual - Configuration](User-Manual#configuration)
+4. Record: [User Manual - Recording](User-Manual#recording-your-first-dataset)
 
 ---
 
 ## **System Architecture & Design**
 
 ### Understanding the System
-1. **[Technical Architecture](Technical-Architecture.md)** System design
+1. **[Technical Architecture](Technical-Architecture)** System design
    - High-level architecture overview
    - Container structure and roles
    - Data flow pipelines
@@ -49,7 +49,7 @@
    - Performance characteristics
    - Hardware requirements
 
-2. **[Tools, Libraries & Dependencies](Tools-Libraries-Dependencies.md)** Technical stack
+2. **[Tools, Libraries & Dependencies](Tools-Libraries-Dependencies)** Technical stack
    - Programming languages used
    - ROS2 frameworks
    - Sensor drivers and packages
@@ -59,17 +59,17 @@
    - Dependency tree visualization
 
 ### Sensor-Specific Details
-- IMU Sensor: Xsens (see [Technical Architecture](Technical-Architecture.md#xsens-imu-container))
-- LiDAR: Ouster (see [Technical Architecture](Technical-Architecture.md#ouster-lidar-container))
-- Camera: RealSense (see [Technical Architecture](Technical-Architecture.md#realsense-container))
-- GNSS: Emlid (see [Technical Architecture](Technical-Architecture.md#emlid-gnss-container))
+- IMU Sensor: Xsens (see [Technical Architecture](Technical-Architecture#xsens-imu-container))
+- LiDAR: Ouster (see [Technical Architecture](Technical-Architecture#ouster-lidar-container))
+- Camera: RealSense (see [Technical Architecture](Technical-Architecture#realsense-container))
+- GNSS: Emlid (see [Technical Architecture](Technical-Architecture#emlid-gnss-container))
 
 ---
 
 ## **For Developers**
 
 ### Development Resources
-1. **[Developer Guide](Developer-Guide.md)** Comprehensive developer reference
+1. **[Developer Guide](Developer-Guide)** Comprehensive developer reference
    - Project structure overview
    - Adding new sensors
    - Working with ROS2 launch files
@@ -79,7 +79,7 @@
    - Contributing guidelines
    - Performance optimization
 
-2. **[Scripts Reference](Scripts-Reference.md)** Script documentation
+2. **[Scripts Reference](Scripts-Reference)** Script documentation
    - Main launch scripts (launch-system.sh, gnome-launch-system.sh)
    - Stop scripts (stop-system.sh, gnome-stop-system.sh)
    - Specialized scripts (tty-perms.sh, pre_recording_test.sh)
@@ -88,42 +88,42 @@
    - Usage patterns and examples
 
 ### How To...
-- **Add a new sensor**: See [Developer Guide - Adding New Sensor](Developer-Guide.md#adding-a-new-sensor)
-- **Modify launch files**: See [Developer Guide - Working with ROS2](Developer-Guide.md#working-with-ros2-launch-files)
-- **Create custom containers**: See [Developer Guide - Building Custom Containers](Developer-Guide.md#building-custom-containers)
-- **Debug issues**: See [Developer Guide - Troubleshooting](Developer-Guide.md#troubleshooting-common-issues)
-- **Optimize performance**: See [Developer Guide - Performance Optimization](Developer-Guide.md#performance-optimization)
+- **Add a new sensor**: See [Developer Guide - Adding New Sensor](Developer-Guide#adding-a-new-sensor)
+- **Modify launch files**: See [Developer Guide - Working with ROS2](Developer-Guide#working-with-ros2-launch-files)
+- **Create custom containers**: See [Developer Guide - Building Custom Containers](Developer-Guide#building-custom-containers)
+- **Debug issues**: See [Developer Guide - Troubleshooting](Developer-Guide#troubleshooting-common-issues)
+- **Optimize performance**: See [Developer Guide - Performance Optimization](Developer-Guide#performance-optimization)
 
 ---
 
 ## **Configuration & Operation**
 
 ### Pre-Recording
-- **[Pre-recording Checklist](Pre-recording-Checklist.md)** Verification steps
-- **[Scripts Reference - pre_recording_test.sh](Scripts-Reference.md#pre_recording_testsh)** Automated testing
+- **[Pre-recording Checklist](Pre-recording-Checklist)** Verification steps
+- **[Scripts Reference - pre_recording_test.sh](Scripts-Reference#pre_recording_testsh)** Automated testing
 
 ### Recording Operations
-- **[Recording Procedure](Recording-Procedure.md)** Step-by-step recording guide
-- **[User Manual - Recording Your First Dataset](User-Manual.md#recording-your-first-dataset)** Detailed recording walkthrough
+- **[Recording Procedure](Recording-Procedure)** Step-by-step recording guide
+- **[User Manual - Recording Your First Dataset](User-Manual#recording-your-first-dataset)** Detailed recording walkthrough
 
 ### Post-Recording
-- **[Post-Recording Procedure](Post-Recording-Procedure.md)** Data handling and processing
-- **[User Manual - After Recording](User-Manual.md#after-recording)** Data verification and playback
+- **[Post-Recording Procedure](Post-Recording-Procedure)** Data handling and processing
+- **[User Manual - After Recording](User-Manual#after-recording)** Data verification and playback
 
 ### Networking
-- **[Networking](Networking.md)** Network setup and configuration
+- **[Networking](Networking)** Network setup and configuration
 
 ---
 
 ## **Platform-Specific Guides**
 
 ### Steam Deck
-- **[Steam Deck](Steam-Deck.md)** SteamDeck-specific deployment
+- **[Steam Deck](Steam-Deck)** SteamDeck-specific deployment
 - Hardware mapping and button configuration
 - Desktop environment setup
 
 ### Docker
-- **[Docker Images](Docker-Images.md)** Container definitions
+- **[Docker Images](Docker-Images)** Container definitions
 - Dockerfile documentation
 - Image building procedures
 
@@ -132,18 +132,18 @@
 ## **Troubleshooting & Support**
 
 ### General Troubleshooting
-- **[Troubleshooting](Troubleshoot.md)** Common issues and solutions
-- **[Developer Guide - Troubleshooting](Developer-Guide.md#troubleshooting-common-issues)** for developers
+- **[Troubleshooting](Troubleshoot)** Common issues and solutions
+- **[Developer Guide - Troubleshooting](Developer-Guide#troubleshooting-common-issues)** for developers
 
 ### By Problem Type
 | Issue | First Check |
 |-------|---|
-| Installation Problems | [Installation & Setup](Installation-Setup.md#troubleshooting-installation) |
-| Sensor Not Found | [User Manual - Troubleshooting](User-Manual.md#troubleshooting) |
-| Recording Issues | [User Manual - Troubleshooting](User-Manual.md#troubleshooting) |
-| Docker Problems | [Developer Guide - Debugging](Developer-Guide.md#debugging-tips) |
-| Network Issues | [Networking](Networking.md) |
-| Script Errors | [Scripts Reference](Scripts-Reference.md) |
+| Installation Problems | [Installation & Setup](Installation-Setup#troubleshooting-installation) |
+| Sensor Not Found | [User Manual - Troubleshooting](User-Manual#troubleshooting) |
+| Recording Issues | [User Manual - Troubleshooting](User-Manual#troubleshooting) |
+| Docker Problems | [Developer Guide - Debugging](Developer-Guide#debugging-tips) |
+| Network Issues | [Networking](Networking) |
+| Script Errors | [Scripts Reference](Scripts-Reference) |
 
 ---
 
@@ -152,11 +152,11 @@
 ### Key Scripts
 | Script | Purpose | Documentation |
 |--------|---------|---|
-| `launch-system.sh` | Start recording (KDE) | [Scripts Reference](Scripts-Reference.md#launch-systemsh) |
-| `gnome-launch-system.sh` | Start recording (GNOME) | [Scripts Reference](Scripts-Reference.md#gnome-launch-systemsh) |
-| `stop-system.sh` | Stop all containers | [Scripts Reference](Scripts-Reference.md#stop-systemsh) |
-| `tty-perms.sh` | Set serial permissions | [Scripts Reference](Scripts-Reference.md#tty-permsh) |
-| `pre_recording_test.sh` | Run diagnostics | [Scripts Reference](Scripts-Reference.md#pre_recording_testsh) |
+| `launch-system.sh` | Start recording (KDE) | [Scripts Reference](Scripts-Reference#launch-systemsh) |
+| `gnome-launch-system.sh` | Start recording (GNOME) | [Scripts Reference](Scripts-Reference#gnome-launch-systemsh) |
+| `stop-system.sh` | Stop all containers | [Scripts Reference](Scripts-Reference#stop-systemsh) |
+| `tty-perms.sh` | Set serial permissions | [Scripts Reference](Scripts-Reference#tty-permsh) |
+| `pre_recording_test.sh` | Run diagnostics | [Scripts Reference](Scripts-Reference#pre_recording_testsh) |
 
 ### Key Topics
 | Topic | Source | Description |
@@ -166,7 +166,7 @@
 | LiDAR Data | Ouster | `/ouster/lidar_packets`, `/ouster/points` |
 | GNSS Data | Emlid | `/fix`, `/fix_velocity` |
 
-See complete topic list in [Technical Architecture](Technical-Architecture.md#topic-organization)
+See complete topic list in [Technical Architecture](Technical-Architecture#topic-organization)
 
 ### Common Commands
 ```bash
@@ -197,31 +197,31 @@ cd docker && bash pre_recording_test.sh
 ## **Learning Paths**
 
 ### Path 1: End User (Just Want to Record Data)
-1. [Home](Home.md)
-2. [Installation & Setup](Installation-Setup.md)
-3. [User Manual](User-Manual.md)
-4. [Recording Procedure](Recording-Procedure.md)
-5. [Post-Recording Procedure](Post-Recording-Procedure.md)
+1. [Home](Home)
+2. [Installation & Setup](Installation-Setup)
+3. [User Manual](User-Manual)
+4. [Recording Procedure](Recording-Procedure)
+5. [Post-Recording Procedure](Post-Recording-Procedure)
 
 ### Path 2: System Administrator
-1. [Installation & Setup](Installation-Setup.md) (full)
-2. [Technical Architecture](Technical-Architecture.md)
-3. [Networking](Networking.md)
-4. [Pre-recording Checklist](Pre-recording-Checklist.md)
-5. [Docker Images](Docker-Images.md)
+1. [Installation & Setup](Installation-Setup) (full)
+2. [Technical Architecture](Technical-Architecture)
+3. [Networking](Networking)
+4. [Pre-recording Checklist](Pre-recording-Checklist)
+5. [Docker Images](Docker-Images)
 
 ### Path 3: Software Developer
-1. [Developer Guide](Developer-Guide.md)
-2. [Technical Architecture](Technical-Architecture.md)
-3. [Tools & Dependencies](Tools-Libraries-Dependencies.md)
-4. [Scripts Reference](Scripts-Reference.md)
-5. [Docker Images](Docker-Images.md)
+1. [Developer Guide](Developer-Guide)
+2. [Technical Architecture](Technical-Architecture)
+3. [Tools & Dependencies](Tools-Libraries-Dependencies)
+4. [Scripts Reference](Scripts-Reference)
+5. [Docker Images](Docker-Images)
 
 ### Path 4: System Customization
-1. [Technical Architecture](Technical-Architecture.md)
-2. [Developer Guide](Developer-Guide.md)
-3. [Tools & Dependencies](Tools-Libraries-Dependencies.md)
-4. [Scripts Reference](Scripts-Reference.md)
+1. [Technical Architecture](Technical-Architecture)
+2. [Developer Guide](Developer-Guide)
+3. [Tools & Dependencies](Tools-Libraries-Dependencies)
+4. [Scripts Reference](Scripts-Reference)
 
 ---
 
@@ -231,23 +231,23 @@ cd docker && bash pre_recording_test.sh
 
 | Document | Purpose | Audience | Length |
 |----------|---------|----------|--------|
-| [Home.md](Home.md) | Overview & navigation | All users | 1-2 min read |
-| [User Manual](User-Manual.md) | Complete user guide | End users | 30-45 min read |
-| [Installation & Setup](Installation-Setup.md) | Installation procedures | Administrators | 30-40 min read |
-| [Technical Architecture](Technical-Architecture.md) | System design details | Developers & admins | 20-30 min read |
-| [Tools & Dependencies](Tools-Libraries-Dependencies.md) | Technical stack reference | Developers | 15-25 min read |
-| [Developer Guide](Developer-Guide.md) | Development reference | Developers | 30-45 min read |
-| [Scripts Reference](Scripts-Reference.md) | Script documentation | Developers & admins | 20-40 min read |
+| [Home](Home) | Overview & navigation | All users | 1-2 min read |
+| [User Manual](User-Manual) | Complete user guide | End users | 30-45 min read |
+| [Installation & Setup](Installation-Setup) | Installation procedures | Administrators | 30-40 min read |
+| [Technical Architecture](Technical-Architecture) | System design details | Developers & admins | 20-30 min read |
+| [Tools & Dependencies](Tools-Libraries-Dependencies) | Technical stack reference | Developers | 15-25 min read |
+| [Developer Guide](Developer-Guide) | Development reference | Developers | 30-45 min read |
+| [Scripts Reference](Scripts-Reference) | Script documentation | Developers & admins | 20-40 min read |
 
 ### Existing Documentation (Reference)
 
-- [Docker Images](Docker-Images.md)
-- [Networking](Networking.md)
-- [Pre-recording Checklist](Pre-recording-Checklist.md)
-- [Recording Procedure](Recording-Procedure.md)
-- [Post-Recording Procedure](Post-Recording-Procedure.md)
-- [Steam Deck](Steam-Deck.md)
-- [Troubleshooting](Troubleshoot.md)
+- [Docker Images](Docker-Images)
+- [Networking](Networking)
+- [Pre-recording Checklist](Pre-recording-Checklist)
+- [Recording Procedure](Recording-Procedure)
+- [Post-Recording Procedure](Post-Recording-Procedure)
+- [Steam Deck](Steam-Deck)
+- [Troubleshooting](Troubleshoot)
 
 ---
 
@@ -285,11 +285,11 @@ cd docker && bash pre_recording_test.sh
 - Use **Ctrl+F** to search within documents
 - Click document links to jump between sections
 - Return here using the **Documentation Index** link
-- Check the [Home](Home.md) page for quick navigation
+- Check the [Home](Home) page for quick navigation
 - Use table of contents at top of each document
 
 ---
 
 **Created**: 2026-03-30  
-**For corrections or suggestions**, please refer to the [Developer Guide](Developer-Guide.md#contributing-changes)  
-**Questions?** Check [Troubleshooting](Troubleshoot.md) or relevant section
+**For corrections or suggestions**, please refer to the [Developer Guide](Developer-Guide#contributing-changes)  
+**Questions?** Check [Troubleshooting](Troubleshoot) or relevant section

@@ -7,12 +7,12 @@ The **FRUC Dataset Apparatus** is a ROS2-based multi-sensor recording system des
 ## Quick Navigation
 
 **New to the system?** Start here:
-- **[User Manual](User-Manual.md)** - Complete guide for recording data (recommended for first-time users)
-- **[Installation & Setup](Installation-Setup.md)** - Step-by-step installation instructions
-- **[Technical Architecture](Technical-Architecture.md)** - System design and components overview
-- **[Scripts Reference](Scripts-Reference.md)** - Detailed documentation of all scripts
-- **[Tools & Dependencies](Tools-Libraries-Dependencies.md)** - Libraries, frameworks, and technical stack
-- **[Developer Guide](Developer-Guide.md)** - For modifying and extending the system
+- **[User Manual](User-Manual)** - Complete guide for recording data (recommended for first-time users)
+- **[Installation & Setup](Installation-Setup)** - Step-by-step installation instructions
+- **[Technical Architecture](Technical-Architecture)** - System design and components overview
+- **[Scripts Reference](Scripts-Reference)** - Detailed documentation of all scripts
+- **[Tools & Dependencies](Tools-Libraries-Dependencies)** - Libraries, frameworks, and technical stack
+- **[Developer Guide](Developer-Guide)** - For modifying and extending the system
 
 ---
 
@@ -20,7 +20,7 @@ The **FRUC Dataset Apparatus** is a ROS2-based multi-sensor recording system des
 
 1. **Install Container Runtime**:
    - **Desktop/Workstation**: Install [Docker and Docker Compose](https://www.docker.com/)
-   - **SteamDeck**: Podman comes pre-installed; use `podman` and `podman-compose` commands (see [Steam Deck](Steam-Deck.md) guide)
+   - **SteamDeck**: Podman comes pre-installed; use `podman` and `podman-compose` commands (see [Steam Deck](Steam-Deck) guide)
 
 2. **Clone the Repository**: Download the repository containing the necessary files for recording:
    ```bash
@@ -129,23 +129,23 @@ Rosbag files will be saved to the `rosbags/` directory in the repository root.
 ## Documentation Map
 
 ### For Users
-- **[User Manual](User-Manual.md)** - How to record data, configure sensors, and process recordings
-- **[Installation & Setup](Installation-Setup.md)** - System requirements and installation procedures
-- **[Troubleshooting](Troubleshoot.md)** - Common issues and solutions
+- **[User Manual](User-Manual)** - How to record data, configure sensors, and process recordings
+- **[Installation & Setup](Installation-Setup)** - System requirements and installation procedures
+- **[Troubleshooting](Troubleshoot)** - Common issues and solutions
 
 ### For Developers
-- **[Developer Guide](Developer-Guide.md)** - Adding sensors, modifying containers, extending functionality
-- **[Technical Architecture](Technical-Architecture.md)** - System design, data flow, and component details
-- **[Scripts Reference](Scripts-Reference.md)** - Detailed documentation of all bash and Python scripts
-- **[Tools & Dependencies](Tools-Libraries-Dependencies.md)** - Complete list of libraries and frameworks
+- **[Developer Guide](Developer-Guide)** - Adding sensors, modifying containers, extending functionality
+- **[Technical Architecture](Technical-Architecture)** - System design, data flow, and component details
+- **[Scripts Reference](Scripts-Reference)** - Detailed documentation of all bash and Python scripts
+- **[Tools & Dependencies](Tools-Libraries-Dependencies)** - Complete list of libraries and frameworks
 
 ### System Setup Guides
-- **[Docker Images](Docker-Images.md)** - Container architecture and building
-- **[Networking](Networking.md)** - Network configuration for multi-sensor systems
-- **[Pre-recording Checklist](Pre-recording-Checklist.md)** - Verification steps before recording
-- **[Post-Recording Procedure](Post-Recording-Procedure.md)** - Data processing after recording
-- **[Recording Procedure](Recording-Procedure.md)** - Step-by-step recording workflow
-- **[Steam Deck](Steam-Deck.md)** - Deployment on SteamDeck
+- **[Docker Images](Docker-Images)** - Container architecture and building
+- **[Networking](Networking)** - Network configuration for multi-sensor systems
+- **[Pre-recording Checklist](Pre-recording-Checklist)** - Verification steps before recording
+- **[Post-Recording Procedure](Post-Recording-Procedure)** - Data processing after recording
+- **[Recording Procedure](Recording-Procedure)** - Step-by-step recording workflow
+- **[Steam Deck](Steam-Deck)** - Deployment on SteamDeck
 
 ---
 
@@ -208,14 +208,14 @@ For detailed requirements, see [Installation & Setup](Installation-Setup.md#syst
 ## Support & Resources
 
 - Full documentation in this wiki
-- Common issues: See [Troubleshooting](Troubleshoot.md)
-- Data storage: Check [Post-Recording Procedure](Post-Recording-Procedure.md)
-- Sensor help: Review specific sensor documentation in [Technical Architecture](Technical-Architecture.md)
+- Common issues: See [Troubleshooting](Troubleshoot)
+- Data storage: Check [Post-Recording Procedure](Post-Recording-Procedure)
+- Sensor help: Review specific sensor documentation in [Technical Architecture](Technical-Architecture)
 
 ---
 
 **Last Updated**: 2026-03-30  
-**Want to contribute?** See [Developer Guide](Developer-Guide.md)
+**Want to contribute?** See [Developer Guide](Developer-Guide)
 
 
 

@@ -654,4 +654,4 @@ docker network inspect docker_ros2-net
 ---
 
 **Last Updated**: 2026-03-30  
-**Related Documentation**: [Technical Architecture](Technical-Architecture.md), [Tools and Libraries](Tools-Libraries-Dependencies.md)
+**Related Documentation**: [Technical Architecture](Technical-Architecture), [Tools and Libraries](Tools-Libraries-Dependencies)

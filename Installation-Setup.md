@@ -24,7 +24,7 @@
 **SteamDeck:**
 - **Base OS**: SteamOS (Holo)
 - **Runtime**: Podman (pre-installed, no Docker installation needed)
-- **Setup**: Enter Linux desktop mode (see [Steam Deck](Steam-Deck.md) guide)
+- **Setup**: Enter Linux desktop mode (see [Steam Deck](Steam-Deck) guide)
 - **Repository**: Usually mounted at `/home/deck/fruc_dataset_apparatus`
 
 ### Network Requirements
@@ -794,12 +794,12 @@ docker-compose build 2>&1 | tee build.log
 
 After successful installation:
 
-1. **Read the User Manual**: [User-Manual.md](User-Manual.md)
+1. **Read the User Manual**: [User Manual](User-Manual)
 2. **Test recording**: Run `./launch-system.sh`
-3. **Review scripts**: See [Scripts-Reference.md](Scripts-Reference.md)
+3. **Review scripts**: See [Scripts Reference](Scripts-Reference)
 4. **Explore topics**: List active topics with `ros2 topic list`
 5. **Visualize data**: Use Foxglove Bridge on port 9092
-6. **Develop custom tools**: See [Developer-Guide.md](Developer-Guide.md)
+6. **Develop custom tools**: See [Developer Guide](Developer-Guide)
 
 ---
 
@@ -813,4 +813,4 @@ After successful installation:
 ---
 
 **Last Updated**: 2026-03-30  
-**Related Docs**: [User Manual](User-Manual.md) | [Technical Architecture](Technical-Architecture.md) | [Developer Guide](Developer-Guide.md)
+**Related Docs**: [User Manual](User-Manual) | [Technical Architecture](Technical-Architecture) | [Developer Guide](Developer-Guide)

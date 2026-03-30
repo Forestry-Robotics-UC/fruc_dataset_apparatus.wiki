@@ -328,4 +328,4 @@ FRUC Dataset Apparatus
 ---
 
 **Last Updated**: 2026-03-30  
-**For detailed setup instructions, see**: [Installation-Setup.md](Installation-Setup.md)
+**For detailed setup instructions, see**: [Installation Setup](Installation-Setup)
