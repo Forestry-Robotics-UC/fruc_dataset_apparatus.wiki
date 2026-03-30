@@ -1,9 +1,24 @@
 
-# Hotspot set-up
-To create a new hotspot network, replace by your interface name, e.g. **wlx28ee520b0419**:
+# Ethernet / Ouster link-local setup
 
-`nmcli dev wifi hotspot ifname [interface name] ssid bolt password "12345678"`
+For the Ouster sensor connection, configure the ethernet interface to use a link-local address and create a dedicated macvlan network so the Ouster container can reach the sensor.
 
-To automatically start the hotspot change the `autoconnect` parameter to `true` of the Hotspot connection:
+1. Ensure the interface is set to link-local on your host (NetworkManager/OS specific).
 
-`nano /etc/NetworkManager/system-connections/Hotspot.nmconnection`
+2. Create a macvlan Docker network:
+
+```bash
+docker network create -d macvlan \
+  --subnet=169.254.0.0/16 \
+  --gateway=169.254.0.1 \
+  -o parent=[the network interface name] \
+  link-local-net
+```
+
+3. Refer to your `docker-compose` config, e.g.:
+
+```yaml
+networks:
+  link-local-net:
+    external: true
+```

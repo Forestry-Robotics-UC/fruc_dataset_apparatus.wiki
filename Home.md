@@ -32,7 +32,7 @@ The recording system is built on ROS2 (Jazzy distribution) and uses containerize
 
 ## Launching the System
 
-### Using Interactive GUI (Recommended)
+### Using Interactive GUI (Recommended if working with the SteamDeck)
 
 From the repository root, run:
 ```bash
@@ -53,6 +53,8 @@ If running on a GNOME desktop system:
 ```
 
 ### Using Docker Compose Directly
+
+> Please note, this will only launch the sensor drivers. Recording will not automatically start with this command.
 
 Navigate to the `docker/` directory:
 ```bash
